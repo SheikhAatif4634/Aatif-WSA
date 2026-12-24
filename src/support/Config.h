@@ -78,7 +78,7 @@ inline constexpr wchar_t kStateFile[] = L"wsa-next.json";
 inline constexpr wchar_t kDownloadFolder[] = L".download";
 
 // Windows 11 is required (WSA 2407 does not run on Windows 10).
-inline constexpr std::uint32_t kMinWindowsBuild = 22000;
+inline constexpr std::uint32_t kMinWindowsBuild = 19045;
 // From this build on Windows refuses WSA; WSAPatch (a separate tool) makes it start again.
 inline constexpr std::uint32_t kPatchFromBuild = 28000;
 
