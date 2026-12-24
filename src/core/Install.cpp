@@ -349,10 +349,7 @@ Result<Outcome> Run(const Manifest& manifest, const Options& options, const Call
     log(Level::Info, Text::Format(IDS_LOG_WINDOWS, system.Version()));
     if (!system.Supported()) return Fail(Text::Format(IDS_WINDOWS_TOO_OLD, system.build, Config::kMinWindowsBuild));
     if (system.x64OnArm64) return Fail(Text::Get(IDS_X64_ON_ARM64));
-            if (manifest.minWindowsBuild > system.build)
-        return Fail(Text::Format(IDS_WINDOWS_TOO_OLD, system.build, manifest.minWindowsBuild));
-        return Fail(Text::Format(IDS_WINDOWS_TOO_OLD, system.build, manifest.minWindowsBuild));
-
+            
     // An official WSA-Next.exe installs official releases only; a build from the sources installs
     // any release (its own builds), with a warning.
     if (manifest.official) log(Level::Info, Text::Get(IDS_LOG_RELEASE_OFFICIAL));
